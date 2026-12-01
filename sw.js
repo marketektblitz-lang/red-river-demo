@@ -1,9 +1,9 @@
 /* Red River service worker (generated at build by vite.config.ts; do not edit dist/sw.js).
    Offline-first for the app shell: every built file is precached on install. The app is a HashRouter SPA,
    so every navigation is index.html; demo data lives in localStorage, so the whole demo works offline. */
-const VERSION = '8c2083eaeb3c'
+const VERSION = 'd941a7db0642'
 const CACHE = `redriver-${VERSION}`
-const FILES = ["./","./assets/index--7TQuFYQ.js","./assets/index-BlATvBwU.css","./favicon.svg","./icons/apple-touch-icon.png","./icons/icon-192.png","./icons/icon-512.png","./icons/icon-maskable-192.png","./icons/icon-maskable-512.png","./index.html","./manifest.webmanifest"]
+const FILES = ["./","./assets/index-DqXtXrnZ.js","./assets/index-eIxu2S9P.css","./favicon.svg","./icons/apple-touch-icon.png","./icons/icon-192.png","./icons/icon-512.png","./icons/icon-maskable-192.png","./icons/icon-maskable-512.png","./index.html","./manifest.webmanifest"]
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(FILES.map((f) => new Request(f, { cache: 'reload' })))).then(() => self.skipWaiting()))
 })
