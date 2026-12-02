@@ -1,9 +1,9 @@
 /* Red River service worker (generated at build by vite.config.ts; do not edit dist/sw.js).
    Offline-first for the app shell: every built file is precached on install. The app is a HashRouter SPA,
    so every navigation is index.html; demo data lives in localStorage, so the whole demo works offline. */
-const VERSION = 'aee21c15c720'
+const VERSION = 'b375f875b810'
 const CACHE = `redriver-${VERSION}`
-const FILES = ["./","./assets/index-DbBX391J.js","./assets/index-DlM0PqSh.css","./favicon.svg","./icons/apple-touch-icon.png","./icons/icon-192.png","./icons/icon-512.png","./icons/icon-maskable-192.png","./icons/icon-maskable-512.png","./index.html","./manifest.webmanifest"]
+const FILES = ["./","./assets/index-CfKAeN0l.js","./assets/index-DK5Cf7Xo.css","./assets/xlsxRead-Bn5mPU4F.js","./favicon.svg","./icons/apple-touch-icon.png","./icons/icon-192.png","./icons/icon-512.png","./icons/icon-maskable-192.png","./icons/icon-maskable-512.png","./index.html","./manifest.webmanifest","./samples/parts-import-sample-with-mistakes.csv","./samples/parts-import-sample.csv","./samples/parts-import-sample.xlsx"]
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(FILES.map((f) => new Request(f, { cache: 'reload' })))).then(() => self.skipWaiting()))
 })

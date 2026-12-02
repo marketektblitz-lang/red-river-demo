@@ -1,0 +1,12 @@
+Part #,Description,Category,Qty On Hand,Min,Cost,Price,Bin,Supplier,Barcode,Image URL
+LF14000NN,"Oil filter, Fleetguard LF14000NN",Filters,20,8,$22.00,$43.50,C1,TruckPro,012345678905,https://parts.example.com/photos/lf14000nn.jpg
+DEF-2.5GAL,DEF fluid 2.5 gal,Fluids,30,10,$9.25,$18.50,D1,Local lube supplier,012345678912,
+tire-11r225-drv,"Tire 11R22.5 drive, 16 ply",Tires,12,8,$305.00,$449.00,Tire rack,Local tire distributor,,
+SA-ASA-5.5,"Automatic slack adjuster 5.5""",Brakes,8,4,$48.00,$89.00,A1,FleetPride,,
+STARTER-HD-37MT,"Starter motor 37MT, heavy duty (reman)",Electrical,3,2,$264.00,$419.00,F1,FleetPride,012345678929,https://parts.example.com/photos/starter-37mt.jpg
+ALT-12V-160A,Alternator 12V 160A (reman),Electrical,4,2,$198.00,$329.00,F1,FleetPride,012345678936,
+BATT-31-1000CCA,"Battery group 31, 1000 CCA",Electrical,10,6,$142.50,$229.00,F2,TruckPro,012345678943,https://parts.example.com/photos/batt-31.jpg
+LAMP-LED-STT,"LED stop/turn/tail lamp, 4"" round",Lighting,24,12,$11.40,$24.00,G3,TruckPro,,
+WIPER-24-HD,"Wiper blade 24"" heavy duty",Cab,18,8,$6.10,$14.00,G4,Local lube supplier,,
+COOLANT-ELC-GAL,Extended life coolant 50/50 (gal),Fluids,40,20,$14.00,$26.00,Bulk,Local lube supplier,,
+HOSE-HEATER-5/8,"Heater hose 5/8"" (per ft)",Cooling,100,40,$1.35,$3.25,E5,TruckPro,,

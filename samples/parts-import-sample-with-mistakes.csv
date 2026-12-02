@@ -1,0 +1,9 @@
+Part #,Description,Category,Qty On Hand,Min,Cost,Price,Bin,Supplier,Barcode,Image URL
+AIR-HOSE-COIL,Coiled air hose set 12 ft,Air system,6,3,$24.00,$49.00,B3,TruckPro,012345678950,
+,Part with no number,Brakes,2,1,$5.00,$9.00,A9,FleetPride,,
+BRAKE-LINING-X,Brake lining block,Brakes,-4,2,$30.00,$58.00,A4,FleetPride,,
+U-JOINT-1810,U-joint 1810 series,Drivetrain,5,2,$31.00,call us,A5,FleetPride,,
+air-hose-coil,Coiled air hose (repeat of row 2),Air system,1,1,$24.00,$49.00,B3,TruckPro,,
+MIRROR-HEAD-W,West coast mirror head,Cab,4,2,$44.00,$86.00,G5,TruckPro,,not a link
+AIR-HOSE-SHORT,Coiled air hose set 6 ft,Air system,3,2,$19.00,$39.00,B3,TruckPro,012345678950,
+WASHER-FLUID-GAL,Washer fluid -20F (gal),Fluids,36,12,$3.10,$7.50,D3,Local lube supplier,,
